@@ -183,10 +183,10 @@ function showWhatsAppMessage() {
     
     modalContent.innerHTML = `
         <h3 style="margin-bottom: 20px; color: #333;">Запись в WhatsApp</h3>
-        <p style="margin-bottom: 25px; color: #666; line-height: 1.6;">
-            Для записи на процедуру свяжитесь с нами в WhatsApp по номеру:<br>
-            <strong>+7 (771) 225-45-41</strong>
-        </p>
+                 <p style="margin-bottom: 25px; color: #666; line-height: 1.6;">
+             Для записи на процедуру свяжитесь с нами в WhatsApp по номеру:<br>
+             <strong>+77712254541</strong>
+         </p>
         <button id="closeModal" style="
             background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
             color: white;
