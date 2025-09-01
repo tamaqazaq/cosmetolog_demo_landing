@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kosmetolog - Современные процедуры для вашей красоты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Главный экран (Hero) -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Kosmetolog</h1>
+            <p class="hero-subtitle">Современные процедуры для вашей красоты и ухода за кожей</p>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Обо мне -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>Фото косметолога</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2>Обо мне</h2>
+                    <p>Я — косметолог с опытом, предлагаю современные уходовые, аппаратные и инъекционные процедуры. Индивидуальный подход и забота о вашей красоте.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Поиск по услугам -->
+    <section class="search-section">
+        <div class="container">
+            <h2>Найти процедуру</h2>
+            <div class="search-container">
+                <input type="text" id="serviceSearch" placeholder="Введите название процедуры..." class="search-input">
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Мои услуги</h2>
+            
+            <!-- Уходовые процедуры -->
+            <div class="service-category">
+                <h3>Уходовые процедуры</h3>
+                <div class="services-grid">
+                    <div class="service-card" data-category="уходовые">
+                        <h4>Чистка лица</h4>
+                        <p class="service-description">Глубокая очистка пор и удаление загрязнений</p>
+                        <p class="service-price">20 000 ₸</p>
+                        <a href="https://wa.me/87712254541" class="btn btn-secondary" target="_blank">Записаться в WhatsApp</a>
+                    </div>
+                    <div class="service-card" data-category="уходовые">
+                        <h4>Пилинг</h4>
+                        <p class="service-description">Обновление кожи и улучшение текстуры</p>
+                        <p class="service-price">25 000 ₸</p>
+                        <a href="https://wa.me/87712254541" class="btn btn-secondary" target="_blank">Записаться в WhatsApp</a>
+                    </div>
+                    <div class="service-card" data-category="уходовые">
+                        <h4>Маска для лица</h4>
+                        <p class="service-description">Интенсивное увлажнение и питание</p>
+                        <p class="service-price">15 000 ₸</p>
+                        <a href="https://wa.me/87712254541" class="btn btn-secondary" target="_blank">Записаться в WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Аппаратные процедуры -->
+            <div class="service-category">
+                <h3>Аппаратные процедуры</h3>
+                <div class="services-grid">
+                    <div class="service-card" data-category="аппаратные">
+                        <h4>Ультразвуковая чистка</h4>
+                        <p class="service-description">Безболезненная очистка ультразвуком</p>
+                        <p class="service-price">30 000 ₸</p>
+                        <a href="https://wa.me/87712254541" class="btn btn-secondary" target="_blank">Записаться в WhatsApp</a>
+                    </div>
+                    <div class="service-card" data-category="аппаратные">
+                        <h4>RF-лифтинг</h4>
+                        <p class="service-description">Подтяжка кожи и омоложение</p>
+                        <p class="service-price">45 000 ₸</p>
+                        <a href="https://wa.me/87712254541" class="btn btn-secondary" target="_blank">Записаться в WhatsApp</a>
+                    </div>
+                    <div class="service-card" data-category="аппаратные">
+                        <h4>Фотоомоложение</h4>
+                        <p class="service-description">Устранение пигментации и сосудов</p>
+                        <p class="service-price">35 000 ₸</p>
+                        <a href="https://wa.me/87712254541" class="btn btn-secondary" target="_blank">Записаться в WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Инъекционные процедуры -->
+            <div class="service-category">
+                <h3>Инъекционные процедуры</h3>
+                <div class="services-grid">
+                    <div class="service-card" data-category="инъекционные">
+                        <h4>Ботокс</h4>
+                        <p class="service-description">Разглаживание морщин и коррекция</p>
+                        <p class="service-price">80 000 ₸</p>
+                        <a href="https://wa.me/87712254541" class="btn btn-secondary" target="_blank">Записаться в WhatsApp</a>
+                    </div>
+                    <div class="service-card" data-category="инъекционные">
+                        <h4>Филлеры</h4>
+                        <p class="service-description">Объемное моделирование лица</p>
+                        <p class="service-price">120 000 ₸</p>
+                        <a href="https://wa.me/87712254541" class="btn btn-secondary" target="_blank">Записаться в WhatsApp</a>
+                    </div>
+                    <div class="service-card" data-category="инъекционные">
+                        <h4>Мезотерапия</h4>
+                        <p class="service-description">Инъекции витаминов и гиалуроновой кислоты</p>
+                        <p class="service-price">40 000 ₸</p>
+                        <a href="https://wa.me/87712254541" class="btn btn-secondary" target="_blank">Записаться в WhatsApp</a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2>Отзывы клиентов</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Отличный результат после чистки лица! Кожа стала намного чище и свежее. Очень довольна!"</p>
+                    <p class="review-author">- Анастасия К.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Профессиональный подход и внимательность к деталям. RF-лифтинг дал потрясающий эффект!"</p>
+                    <p class="review-author">- Елена М.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Долго искала хорошего косметолога. Теперь я с Uteeva! Все процедуры проходят комфортно."</p>
+                    <p class="review-author">- Мария С.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2>Часто задаваемые вопросы</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Как подготовиться к процедуре?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>За 2-3 дня до процедуры избегайте загара, не используйте агрессивные скрабы и пилинги. В день процедуры не наносите макияж и кремы.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Сколько длится процедура?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Время зависит от типа процедуры: чистка лица - 1-1.5 часа, пилинг - 30-45 минут, аппаратные процедуры - 1-2 часа.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Есть ли противопоказания?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Да, противопоказания включают беременность, лактацию, острые воспаления кожи, онкологические заболевания. Консультация обязательна.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Как ухаживать за кожей после процедуры?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Используйте солнцезащитный крем, избегайте бани и сауны 3-5 дней, не применяйте агрессивные средства. Соблюдайте рекомендации косметолога.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Когда будет виден результат?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Результат зависит от процедуры: чистка - сразу, пилинг - через 3-7 дней, аппаратные процедуры - через 2-4 недели, инъекции - через 1-2 недели.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Можно ли делать процедуры летом?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Летом можно делать большинство процедур, но важно усилить защиту от солнца. Некоторые пилинги лучше перенести на осень.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <h2>Связаться со мной</h2>
+            <div class="contacts-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Телефон</h4>
+                        <p>+7 (771) 225-45-41</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>WhatsApp</h4>
+                        <p>+7 (771) 225-45-41</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Instagram</h4>
+                        <p>@kosmetolog</p>
+                    </div>
+                </div>
+                <div class="contact-action">
+                    <a href="https://wa.me/87712254541" class="btn btn-primary btn-large" target="_blank">Записаться сейчас</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Kosmetolog. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
